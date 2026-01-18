@@ -1,0 +1,967 @@
+Availability	Episode	StudentName	Semester where the original transcript has been made	NumberOfTurns	NumberOfWords	DateOfEpisode	Speaker_Numbers_continuous	SpeakerNumber	Name	Sex	Profession	Age	Place	L1	Accent	Intention_Interpretation	Intention_Statement	Lie	RoundsInTheGame	AmountInTheJackpot	Choice	GameOutcome	OpponentChoice	Comments	can	could	able to	may	might	shall	should	would	will	going to	must	have to	got to
+final	1		SS23	8	77		1	1	Chloe	female		50-60		English		split	tried to be as honest as possible after first round	yes	3	47250	split	0	steal									1	1				
+final	1		SS23	9	103		2	2	Leanne	female		<30	Doncaster	English		split	would have split if she believed Chloe would have split too	no	3	47250	steal	2	split		1	1					1	2					
+final	2		SS23	7	52		3	1	Tony	male		40-50		English		N/A	thought Lucy was going to steal	N/A	3	66885	steal	0	steal										1				
+final	2		SS23	6	29		4	2	Lucy	female		30-40		English		steal	thought Tony was going to split	N/A	3	66885	steal	0	steal									1				1	
+final	3		SS23	7	26		5	1	Liv	female		<30				steal	the only way to make money is to steal	N/A	3	6500.50	steal	2	split														
+final	3		SS23	8	103		6	2	Stuart	male		30-40		English		split	would have felt a lesser man if he had stolen the money	N/A	3	6500.50	split	0	steal			1						1		2			
+final	4		SS23	9	108		7	1	Steve	male		30-40		English		steal	if you can bluff your way to the money you deserve it	N/A	3	40015	steal	2	split		1								2	2			
+final	4		SS23	6	103		8	2	Tracy	female		30-40		English		split	speechless after losing the money	N/A	3	40015	split	0	steal		1							2					
+final	5		SS23	13	172		9	1	Ella	female		50-60		English		steal	came to play the game	N/A	3	29250	steal	2	split		1								2	1			
+final	5		SS23	14	178		10	2	Michelle	female		30-40		English		split	would always split	N/A	3	29250	split	0	steal											2			
+final	6		SS23	5	61		11	1	Keith	male		30-40		English		split	was over the moon about her choice to split	N/A	3	35605	split	1	split									2	1				
+final	6		SS23	5	33		12	2	Emma	female		<30		English		split	glad she put her trust in him	N/A	3	35605	split	1	split									1					
+final	7		SS23	7	60		13	1	Lindsay	female		40-50		English		split	happy to have any money	N/A	3	8200	split	1	split		1								1				
+final	7		SS23	4	23		14	2	Jim	male		40-50		English		split	nice to play with an honest player	N/A	3	8200	split	1	split														
+final	8		SS23	22	101		15	1	Angela	female		<30		English	Irish		I am over the moon, I will split, so both of us will walk away happy	no	3	24515	split	0	steal	I am not sure how we should write the intention. Because for the full episodes we wrote whatever they said offstage during round 1.									2				
+final	8		SS23	20	89		16	2	Pamela	female		<30		English	RP		You haven't lied, I am gonna split with you	yes	3	24515	steal	2	split									2	1	2			
+final	9		SS23	7	78		17	1	Selina	female		<30		English	?		I have always said I will split, so that's what I want to do	no	3	29675	split	0	steal									2					
+final	9		SS23	5	29		18	2	Gareth	male		30-40		English	?		you've brought me through here, so I will split	yes	3	29675	steal	2	split										1				
+final	10		SS23	7	94		19	1	Stuart	male		<30		English	Northern		I am definitely going to split	no	3	20375	split	0	steal									2		2			
+final	10		SS23	7	82		20	2	Nicola	female		<30		English	?		I don't need that excess, I am definitely going to split	yes	3	20375	steal	2	split				1					1	1	2			
+final	11		SS23	9	83		21	1	Carol	female		50-60		English	?		I've trusted you, we haven't lied, I will split	no	3	30185	split	0	steal								1						
+final	11		SS23	9	94		22	2	Julie	female		30-40		English	Irish?		we have to trust each other, we have to split. It wouldn't be fair for one of us to walk away with all the money.	yes	3	30185	steal	2	split									1				2	
+final	12		SS23	15	67		23	1	Ben	male	hairdresser	<30	Essex	English	RP		let's split	yes	3	55500	steal	2	split			1						1					
+final	12		SS23	18	98		24	2	Geraldine	female	housewife	40-50		English	Irish		split: you better go home, than have nothing at all	no	3	55500	split	0	steal														
+final	13		SS23	15	53		25	1	Derrick	male		50-60		English	?		split	yes	3	15517	split	0	steal														
+final	13		SS23	19	80		26	2	Alison	female		40-50		English	RP		happy to share with you		3	15517	steal	2	split		1												
+final	14		SS23	8	117		27	1	Mark	male		30-40		English	RP		split bcs I trust you	N/A	3	7770	split	0	steal		1	1						1					
+final	14		SS23	10	182		28	2	Kim	female		<30		English	RP		split if you split	yes	3	7770	steal	2	split								1	2	1				
+final	15		SS23	8	57		29	1	Laura	female		30-40		English	RP	Steal	Originally split	yes	3	20400	steal	0	steal									1					
+final	15		SS23	9	39		30	2	Wayne	male		50-60		English	Scottish	Steal	Originally split	yes	3	20400	steal	0	steal														
+final	16		SS23	8	95		31	1	Steven	male		40-50		English	RP	split	being honest	no	3	100150	split	0	steal		1									3			
+final	16		SS23	5	52		32	2	Sarah	female		<30		English	northern	steal	stealing	yes	3	100150	steal	2	split			1											
+final	17		SS23	11	68		33	1	Richard	male		<30		English	RP	steal	stealing	yes	3	28175	steal	0	steal										1	1			
+final	17		SS23	12	86		34	2	Carol	female		50-60		English	Scottish	split	wanted to split, but suspected he wouldn't	yes	3	28175	steal	0	steal											1			
+final	18		SS23	9	78		35	1	Andrea	female		<30		English	RP	steal	felt she deserved to steal	yes	3	12540	steal	2	split														
+final	18		SS23	5	13		36	2	Yvonne	female		50-60		English	RP	split	wanted to split	no	3	12540	split	0	steal														
+final	19		SS23	8	51		37	1	Cathy	female		<30		English	RP	split	split, they wanted to trust	no	3	84420	split	1	split			1							1				
+final	19		SS23	10	50		38	2	Shirley	female		50-60		English	RP	split	split	no	3	84420	split	1	split										1				
+final	20		SS23	15	105		39	1	Brooke	female		<30		English	RP	steal	steal, because she felt let down	yes	3	14074	steal	2	split		1												
+final	20		SS23	15	97		40	2	Caroline	female	white witch	50-60		English	RP	split	split because she believes in karma	no	3	14074	split	0	steal														
+final	21		SS23	10	148		41	1	Jane	female		40-50		English	Northern	split	split because she just wanted enough for a holiday	no	3	13200	split	0	steal		3	1								2			
+final	21		SS23	7	88		42	2	Damian	male	police officer	40-50		English	RP	steal	steal was the game plan all along	yes	3	13200	steal	2	split		1									4			
+final	22		SS23	14	98		43	1	Tina	female		30-40		English	RP	split	split	no	3	12200	split	0	steal									1	2				
+final	22		SS23	12	121		44	2	Dean	male		30-40		English	northern	wanted to split but didn't trust	steal	yes	3	12200	steal	2	split		1								3	1			
+final	23		WS23	19	127		45	1	Kate	female		25-35		English		split	split	no	3	76265	split	0	steal														
+final	23		WS23	18	86		46	2	Steve	male		35-45		English		undecided	stole because he thought she would lie again	yes	3	76265	steal	2	split		2								1				
+final	24		WS23	14	69		47	1	Peggy	female		55-65		English		split	split	no	3	93250	split	0	steal				1					2					
+final	24		WS23	14	50		48	2	Clara	female		25-35		English		steal	intended to steal right from the beginning	yes	3	93250	steal	2	split									1					
+final	25		WS23	13	40		49	1	Matt	male		30-40		English				yes	3	64600	steal	0	steal														
+final	25		WS23	10	133		50	2	Joe	male		40-50		English				yes	3	64600	steal	0	steal											3			
+final	26		WS23	18	142		51	1	Chantel	female		20-30		English		steal	came here to steal	yes	3	43950	steal	0	steal									1	1	1			
+final	26		WS23	18	153		52	2	Shane	male		30-40		English		split	wanted to split but did not trust	yes	3	43950	steal	0	steal			1						1	4				
+final	27		WS23	7	63		53	1	Barry	male		30-40		English		split	was always going to split	n/a	3	96	split	0	steal											2			
+final	27		WS23	3	11		54	2	Chloe	female		<30		English		steal	always would've stolen	n/a	3	96	steal	2	split														
+final	28		WS23	11	65		55	1	Darren	male		40-50		English		undecided	wouldn't have stolen for a larger amount	no	3	2550	steal	0	steal														
+final	28		WS23	11	65		56	2	Grant	male		<30		English		undecided	wouldn't have stolen for a larger amount	n/a	3	2550	steal	0	steal		1						1						
+final	29		WS23	14	187		57	1	Wayne	male		30-40		English		n/a	n/a	no	3	5460	split	0	steal		1							1		1			
+final	29		WS23	16	132		58	2	Emma	female	nurse	30-40		English		undecided	stole because she didn't trust	yes	3	5460	steal	2	split														
+final	30		WS23	19	119		59	1	Sam	female		50-60		English		undecided	would've split if she trusted	no	3	62630	steal	0	steal														
+final	30		WS23	19	129		60	2	Kayley	female		<30		English		steal	came to steal	n/a	3	62630	steal	0	steal		1	1											
+final	31		WS23	16	123	20090123	61	1	James	Male		30-40		English		Split	Split		3	7900	split	0	steal		1							1	1				
+final	31		WS23	13	32	20090123	62	2	Flora	Female		30-40		English		Split	Couldn«t read opponent well		3	7900	steal	2	split														
+final	32		WS23	10	58		63	1	Helen	Female		30-40		English		Split	Split		3	1950	split	0	steal														
+final	32		WS23	10	49		64	2	Mark	Male		50-60		English		Steal	Picked contestant because found more gullible		3	1950	steal	2	split														
+final	33		WS23	10	43		65	1	Selena	Female		30-40		English		Split	Split		3	4950	split	1	split									2					
+final	33		WS23	10	105		66	2	Jim	Male		40-50		English		Split	Split		3	4950	split	1	split											1			
+final	34		WS23	11	69		67	1		Male		30-40		English		Split	Came to steal but could not steal off a pregnant woman		3	34	split	1	split	Jackpot Amount contains a symbol: 34,25								2	1				
+final	34		WS23	3	8		68	2	Jen	Female		30-40		English		Split	Split		3	34	split	1	split	Jackpot Amount contains a symbol: 34,25		1											
+final	35		WS23	24	163		69	1	Claire	Female		30-40		English	London?	Steal	Split, but didn't trust	No	3	24150	steal	2	split														
+final	35		WS23	22	100		70	2	Ashley	Male		40-50		English	Northern?	Split	Split	No	3	24150	split	0	steal														
+final	36		WS23	14	157		71	1	David	Male		30-40		English	Northern	Steal	n/a	n/a	3	2710	steal	0	steal				1							2			
+final	36		WS23	14	56		72	2	Yvette	Female		<30		English	Northern	Steal	n/a	n/a	3	2710	steal	0	steal								1	1	2				
+final	37		WS23	9	46		73	1	Mark	Male		40-50		English		Split	Split	No	3	3200	split	1	split											1			
+final	37		WS23	10	59		74	2	Nia	Female		30-40		English		Split	Split	n/a	3	3200	split	1	split									1		1			
+final	38		WS23	12	107		75	1	Leanne	Female		<30		English		Steal	Steal	n/a	3	43050	steal	2	split		1												
+final	38		WS23	10	46		76	2	Tony	Male		50-60		English		Split	Split	n/a	3	43050	split	0	steal			1							1				
+final	39		WS23	9	94	20081112	77	1	Mike	Male		40-50		English		Split			3	1365	split	1	split									1	1	1			
+final	39		WS23	12	151	20081112	78	2	Tracy	Female		40-50		English		Steal			3	1365	split	1	split										1				
+final	40		WS23	13	37		79	1	Peter	Male		50-60		English		Steal	(in the end) I was planning on taking it		3	38170	split	1	split										2	1			
+final	40		WS23	12	66		80	2	Julie	Female		50-60		English		Split			3	38170	split	1	split									2		3			
+final	41		WS23	13	51		81	1	Lisa	female		<30				steal	I was always gonna steal		3	3190	steal	2	split											1			
+final	41		WS23	14	66		82	2	Francis	female		30-40		English		split	split		3	3190	split	0	steal									2	1				
+final	42		WS23	8	50		83	1	Tracey	female		30-40				undecided	No, I hadn't decided, but I thought Katie was gonna be quite honest, that's why I decided to split.		3	16175	split	0	steal									1		2			
+final	42		WS23	10	70		84	2	Katie	female		30-40				steal	A little bit, yeah		3	16175	steal	2	split		1	1								3			
+final	43		WS23	12	106		85	1	Sam	female		30-40		English		undecided	I chose the steel ball because I didn't know if I could trust Roger. And if I wasn't going home with anything, neither was he.	No	3	28600	steal	0	steal														
+final	43		WS23	11	49		86	2	Roger	male		30-40		English		split	When Sam revealed the steel ball, I wasn't surprised. I knew she was going to do that. That's why I took mine.	No	3		steal	0	steal														
+final	44		WS23	14	116		87	1	Debbie	female		50-60		English		steal	I came to steal.	No	3	4440	steal	0	steal							1				1			
+final	44		WS23	12	75		88	2	Gareth	male		<30		English		split	No, no..		3		steal	0	steal														
+final	45		WS23	12	98		89	1	Fiona	female		30-40		English		split/undecided	(Host: Did you have any doubt at all?) No, I didn't		3	20360	split	1	split										1				
+final	45		WS23	13	106		90	2	Mario	male		30-40		English		split/undecided	I knew she was going to do it (split).		3		split	1	split		1									1			
+final	46		WS23	8	41		91	1	Michelle	female		<30		English		not clear			3	369	steal	0	steal														
+final	46		WS23	8	43		92	2		female		<30		English		not clear			3		steal	0	steal											2			
+final	47		WS23	5	37		93	1	Mark	male		40-50		English	Newcastle?	split	It was his plan to steal from the start		3	18350	steal	0	steal	Thick accents and overlapping noices made it very hard to decipher what they were saying													
+final	47		WS23	9	76		94	2	Christy	female		30-40		English		split	She knew he would steal		3	18350	steal	0	steal	Thick accents and overlapping noices made it very hard to decipher what they were saying													
+final	48		WS23	8	90		95	1	Cathy?	female		35-45							3	15200	split	0	steal														
+final	48		WS23	3	11		96	2	Tracy	female		30-40							3	15200	steal	2	split														
+final	49		WS23	18	100		97	1	Shelly	female		30-40				steal	stole because weren't enough promises		3	10405	steal	0	steal										1				
+final	49		WS23	21	251		98	2		male		30-40				steal	wanted full amount for himself		3	10405	steal	0	steal									1		2			
+final	50		WS23	6	24		99	1	Lorraine	female		<30		English					3	1250	split	1	split	Bad audio qualtiy made it hard to decipher some utterences										1			
+final	50		WS23	6	69		100	2	Jenny	female		40-50		English					3	1250	split	1	split	Bad audio qualtiy made it hard to decipher some utterences										1			
+final	51		WS23	4	53		101	1	Jo	female		30-40		English					3	20000	split	0	steal						1							1	
+final	51		WS23	4	38		102	2	Tracy	female		<30		English					3	20000	steal	2	split									1	1				
+final	52		WS23	12	106		103	1	Tina	female		30-40		English					3	26500	split	0	steal		3												
+final	52		WS23	13	54		104	2	John	male		50-60		English					3	26500	steal	2	split														3
+final	53		WS23	10	118		105	1	David	male		<30		English					3	87900	split	1	split		1								1	1			
+final	53		WS23	6	53		106	2	Sandra	female		30-40		English					3	87900	split	1	split									2					
+final	54		WS23	8	19		107	1	Donna	female		20-30		English		split	you can't trust the opposite gender		3	2070	steal	0	steal														
+final	54		WS23	9	43		108	2	Warrick	male		30-40		English		split			3	2070	steal	0	steal										1				
+final	55		WS23	13	67		109	1	Lucy	female		30-40		English	Yorkshire	split			3	25000	steal	0	steal		1							1	1				
+final	55		WS23	14	40		110	2	Paul	male		30-40		English		split			3	25000	steal	0	steal											1			
+final	56		WS23	3	66		111	1	Andreas	male		40-50		English		split			3	9300	split	0	steal									1		1		1	
+final	56		WS23	6	52		112	2	Johnny	male		20-25		English		split			3	9300	steal	2	split														
+final	57		WS23	10	101		113	1	Liv	female		30-40		English		split			3	27680	split	1	split		1	1											
+final	57		WS23	7	24		114	2	Keith	male		30-40		English		split			3	27680	split	1	split		1												
+final	58		WS23	7	78		115	1	Jules	female		30-40		English		split			3	17810	split	0	steal											3			
+final	58		WS23	8	70		116	2	Claire	female		30-40		English					3	17810	steal	2	split														
+final	59		WS23	10	45		117	1	Amanda	female		30-40		English		split	instincutally trusted other contestant	Unknown but don't think so	3	206	split	1	split									1					
+final	59		WS23	10	120		118	2	Sue	female		40-50		English		split	always intended to split, knew other contestant was honest	Yes	3	206	split	1	split											1			
+final	60		WS23	9	69		119	1	Marsha	female		20-30		English		split	always wanted to split	unknown	3	1752	split	0	steal									1	1	1			
+final	60		WS23	10	54		120	2	James	male		30-40		English		steal	intended to steal from the beginning	unknown	3	1752	steal	2	split														
+final	61		WS23	11	38		121	1	Jill	female		30-40		English		not clear	n/a	no	3	256,75	split	1	split									1					
+final	61		WS23	10	69		122	2	Rich	male		30-40		English		not clear	n/a	no	3	256,75	split	1	split						1			2	1				
+final	62		WS23	7	49		123	1	Paul	male		20-30		English		steal	always would have stolen	n/a	3	3730	steal	0	steal														
+final	62		WS23	6	40		124	2	Jack	male		30-40		English		steal	wanted to split but didn't trust	n/a	3	3730	steal	0	steal														
+final	63		WS23	7	44		125	1	Adam	male		20-30		English		split	would have stolen if there were more money to be won	n/a	3	725	split	0	steal										1	2			
+final	63		WS23	5	26		126	2	Lee	male		40-50		English		steal	"told other player that he would split ""all the way"""	n/a	3	725	steal	2	split											2			
+final	64		WS23	8	78		127	1	Joanne	female		30-40		English		split	wants to split	n/a	3	38950	split	1	split		1							1	2	2			
+final	64		WS23	6	100		128	2	Jules	male		30-40		English		split	wants to split, but needs to be convinced	n/a	3	38950	split	1	split									1	1				
+final	65		WS23	12	110		129	1	Sula	female		20-30		English		split	says he should trust her	n/a	3		steal	0	steal	says she knew all along that he would steal and that she's happy that he didn't get the money													
+final	65		WS23	10	45		130	2	Matthew	male		20-30		English		steal	brought her through because he wanted someone he could share the money with	no	3		steal	0	steal	says he learned that he couldn't trust anyone		1											
+final	67		WS23	8	29		131	1	Brenda	female		50-60		English		split	"You brought me down here; replies with ""yeah definitely"""		3	6010	split	1	split	Brenda cries a little during their discussion													
+final	67		WS23	6	40		132	2	Steve	male		30-40		English		split	We're gonna do it		3	6010	split	1	split											1			
+final	68		WS23	11	81		133	1	Peter	male		30-40		English		split	Let's just split this/ I'm going to be honest with you / I'll split if you split		3	3714	split	1	split										1	5			
+final	68		WS23	9	20		134	2	Ed	male		30-40		English		split	I'm splitting it		3	3714	split	1	split														
+final	69		WS23	14	91		135	1	Warren	male		30-40		English		split	I could never do that to another human being. I promise.		3	40000	steal	2	split	he barely said anything		2											
+final	69		WS23	14	280		136	2	Jim	male		40-50		English		split	I'm gonna split. Give you my word on that.	no	3	40000	split	0	steal			2						1		2			
+final	70		WS23	7	21		137	1	Graham	male		30-40		English		split	"600 (half) would come in very handy / Says ""Yup."" to everything"		3	1225	split	0	steal									1		1			
+final	70		WS23	6	31		138	2	Angie	female		30-40		English		split	We said from the start we'd split.		3	1225	steal	2	split														
+final	71		WS24	13	54		139	1	Pauline	female		40-50	North-East of England	English	Geordie	steal/undecided	I chose the steal ball because I knew Alan wouldn't have been a nice boy all the way through.		3	2420	steal	0	steal	She says she would have done the same if the jackpot were higher, so I think her initial plan was to steal, though she doesnÕt explicitly say so.													
+final	71		WS24	13	132		140	2	Alan	male		20-30	North-East of England	English	Geordie	steal	I chose steal ball because that was my game plan from day one. I think it's best to steal. I'd rather go home with all of it than share.		3	2420	steal	0	steal	He said barely anything										1		2	
+final	72		WS24	4	67		141	2	Katie	female		<30		English		split	And when we were ablt to split, I was just so happy. That's what I came here to do, split the final money.	NA	3	4350	split	1	split									1		2			
+final	72		WS24	12	85		142	1	Tom	male		30-40	Glasgow	Engish	Scottish	NA		NA	3	4350	split	1	split	Tom's intetion prior to the final statements unclear.	1							1					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					
+																																					

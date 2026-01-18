@@ -1,0 +1,441 @@
+---
+title: "LanguageCooperation_Analysis"
+author: "Philipp Seifert-Kehrer"
+date: "26 12 2025"
+output:
+  pdf_document: default
+  html_document: default
+---
+
+# Install and load packages
+
+```{r}
+install.packages("tidyverse") # this installs the package. you only need to run this once -> then the package is saved on your computer for future use
+```
+
+```{r}
+library(tidyverse) # this loads the package; you need to run this every time you open the R file
+```
+
+# Data import
+
+```{r}
+data <- read.delim("GoldenBalls_MetaData_WS25.txt")
+```
+
+# Data wrangling
+
+## Sanitizing & normalization
+
+-   just relevant columns
+-   no NA entries
+
+```{r}
+data_sanitized <- data %>%
+  filter(!is.na(Episode)) %>%
+  #filter(!(NumberOfWords < 30)) %>%
+  mutate(across(c(can, could, able.to, may, might, shall, should, would, will, going.to, must, have.to, got.to), ~ ifelse(is.na(.x), 0, .x))) %>%
+  select(Episode, NumberOfTurns, NumberOfWords, SpeakerNumber, Name, Sex, Age, Intention_Interpretation, Lie, Choice, GameOutcome, OpponentChoice, can, could, able.to, may, might, shall, should, would, will, going.to, must, have.to, got.to)
+
+
+data_normalized <- data_sanitized %>%
+  mutate(choice_combination = paste(Choice, OpponentChoice, sep = "-")) %>%
+  mutate(weak = can + could + able.to + may + might + would) %>%
+  mutate(strong = will + going.to + must + have.to + got.to + shall + should) %>%
+  mutate(all = weak + strong) %>%
+  
+  mutate(weak_norm = weak/NumberOfWords * mean(NumberOfWords)) %>%
+  mutate(strong_norm = strong/NumberOfWords * mean(NumberOfWords)) %>%
+  mutate(all_norm = all/NumberOfWords * mean(NumberOfWords)) 
+
+data_strength <- data_normalized %>%
+  pivot_longer(
+    cols = c(weak_norm, strong_norm),
+    names_to = "Strength",
+    values_to = "norm"
+  ) %>%
+  mutate(
+    Strength = recode(
+      Strength,
+      weak_norm = "weak",
+      strong_norm = "strong"
+    )
+  )
+```
+
+# Data visualization
+
+## Function definitions
+
+```{r}
+palette_2 <- c("goldenrod1", "mediumorchid1")
+
+make_violin <- function(data, x, y, x_title, y_title) {
+  medians <- data %>%
+    group_by({{ x }}) %>%
+    summarize(median_val = median({{ y }}))
+  
+  ggplot(data, aes(x = {{ x }}, y = {{ y }}, fill = {{ x }})) +
+  geom_boxplot(size = 1, width = 0.6) + 
+  geom_violin(alpha = 0.2, scale = "width", width = 0.6) +
+  geom_text(
+      data = medians,
+      aes(x = {{ x }}, y = median_val, label = round(median_val, 2)),
+      color = "black",
+      vjust = -0.5,
+      size = 3
+    ) +
+    xlab(paste("\n", x_title, "\n")) +
+    ylab(paste("\n", y_title, "\n")) +
+    labs(fill = x_title) +
+    theme_minimal() +
+    theme(
+      title = element_text(size = 8, face = "bold"),
+      plot.title = element_text(hjust = 0),
+      axis.title = element_text(size = 12),
+      axis.text = element_text(size = 10, face = "bold"),
+      strip.text.x = element_text(size = 9)
+    ) +
+    scale_fill_manual(values = if (length(unique(dplyr::pull(data, {{ x }})))== 2) palette_2 else palette_4)
+}
+
+make_violin_combined <- function(data, x, y, facet_var, x_title, y_title, facet_order = NULL) {
+  
+  if (!is.null(facet_order)) {
+    data <- data %>%
+      mutate({{ facet_var }} := factor({{ facet_var }}, levels = facet_order))
+  }
+  
+  medians <- data %>%
+    group_by({{ facet_var }}, {{ x }}) %>%
+    summarize(median_val = median({{ y }}), .groups = "drop")
+  
+  ggplot(data, aes(x = {{ x }}, y = {{ y }}, fill = {{ x }})) +
+    geom_boxplot(size = 1, width = 0.9, linewidth = 0.6) +
+    geom_violin(alpha = 0.2, scale = "width", width = 0.9) +
+    geom_text(
+      data = medians,
+      aes(y = median_val, label = round(median_val, 2)),
+      vjust = -0.5,
+      size = 3
+    ) +
+    facet_wrap(vars({{ facet_var }})) +
+    xlab(paste("\n", x_title, "\n")) +
+    ylab(paste("\n", y_title, "\n")) +
+    labs(fill = x_title) +
+    theme_minimal() +
+    theme(
+      title = element_text(size = 8, face = "bold"),
+      axis.title = element_text(size = 12),
+      axis.text = element_text(size = 10, face = "bold"),
+      strip.text = element_text(size = 10, face = "bold"),
+      panel.spacing = unit(0.2, "lines")
+    ) +
+    scale_fill_manual(
+      values = if (length(unique(dplyr::pull(data, {{ x }}))) == 2)
+        palette_2 else palette_4
+    )
+}
+
+make_ci <- function(data, x, y, x_title, y_title) {
+  data_summary = data %>%
+  group_by({{ x }}) %>%
+  summarize(mean = mean({{ y }}), sd = sd({{ y }}), n_choice = n()) %>%
+    mutate(se = sd/sqrt(n_choice),
+         ci_lower = mean - qt(1 - (0.05 / 2), n_choice - 1) * se,
+         ci_upper = mean + qt(1 - (0.05 / 2), n_choice - 1) * se)
+
+ci <- ggplot(data_summary, aes(x = {{ x }}, y = mean, color = {{ x }})) +
+  geom_point() +
+  geom_errorbar(aes(ymin = ci_lower, ymax = ci_upper), linewidth = 0.7) + 
+  xlab(paste("\n", x_title, "\n")) +
+  ylab(paste("\n", y_title, "\n")) +
+  labs(color = x_title) +
+  theme_minimal() +
+    theme(
+      title = element_text(size = 8, face = "bold"),
+      plot.title = element_text(hjust = 0),
+      axis.title = element_text(size = 12),
+      axis.text = element_text(size = 10, face = "bold"),
+      strip.text.x = element_text(size = 9)
+    ) +
+  scale_color_manual(values = if (length(unique(dplyr::pull(data, {{ x }})))== 2) palette_2 else palette_4)
+} 
+
+make_ci_combined <- function(data, x, y, facet_var, x_title, y_title, facet_order = NULL) {
+  
+    if (!is.null(facet_order)) {
+      data <- data %>%
+        mutate({{ facet_var }} := factor({{ facet_var }}, levels = facet_order))
+    }
+  
+  data_summary <- data %>%
+    group_by({{ facet_var }}, {{ x }}) %>%
+    summarize(
+      mean = mean({{ y }}),
+      sd = sd({{ y }}),
+      n_choice = n(),
+      .groups = "drop"
+    ) %>%
+    mutate(
+      se = sd / sqrt(n_choice),
+      ci_lower = mean - qt(1 - 0.05 / 2, n_choice - 1) * se,
+      ci_upper = mean + qt(1 - 0.05 / 2, n_choice - 1) * se
+    )
+  
+  ggplot(data_summary, aes(x = {{ x }}, y = mean, color = {{ x }})) +
+    geom_point(size = 2) +
+    geom_errorbar(
+      aes(ymin = ci_lower, ymax = ci_upper),
+      linewidth = 0.7
+    ) +
+    facet_wrap(vars({{ facet_var }})) +
+    xlab(paste("\n", x_title, "\n")) +
+    ylab(paste("\n", y_title, "\n")) +
+    labs(color = x_title) +
+    theme_minimal() +
+    theme(
+      title = element_text(size = 8, face = "bold"),
+      axis.title = element_text(size = 12),
+      axis.text = element_text(size = 10, face = "bold"),
+      strip.text = element_text(size = 10, face = "bold")
+    ) +
+    scale_color_manual(values = palette_2)
+}
+
+
+```
+
+
+## Weak Modals
+
+```{r}
+violin_weak <- 
+  make_violin(data_normalized, Choice, weak_norm, "Speaker Choice", "freq of Weak Modal Verbs in final round")
+violin_weak
+
+ci_weak <- 
+  make_ci(data_normalized, Choice, weak_norm, "Speaker Choice", "freq of Weak Modal Verbs in final round")
+ci_weak
+
+wilcox.test(
+  weak_norm ~ Choice,
+  data = data_normalized,
+  exact = FALSE
+)
+
+data_summary = data_normalized %>%
+  group_by(Choice) %>%
+  summarize(mean = mean(weak_norm), sd = sd(weak_norm), n_choice = n()) %>%
+    mutate(se = sd/sqrt(n_choice),
+         ci_lower = mean - qt(1 - (0.05 / 2), n_choice - 1) * se,
+         ci_upper = mean + qt(1 - (0.05 / 2), n_choice - 1) * se)
+data_summary
+```
+
+
+## Strong Modals
+
+```{r}
+violin_strong <- 
+  make_violin(data_normalized, Choice, strong_norm, "Speaker Choice", "freq of Strong Modal Verbs in final round")
+violin_strong
+
+ci_strong <- 
+  make_ci(data_normalized, Choice, strong_norm, "Speaker Choice", "freq of Weak Modal Verbs in final round")
+ci_strong
+
+wilcox.test(
+  strong_norm ~ Choice,
+  data = data_normalized,
+  exact = FALSE
+)
+
+data_summary = data_normalized %>%
+  group_by(Choice) %>%
+  summarize(mean = mean(strong_norm), sd = sd(strong_norm), n_choice = n()) %>%
+    mutate(se = sd/sqrt(n_choice),
+         ci_lower = mean - qt(1 - (0.05 / 2), n_choice - 1) * se,
+         ci_upper = mean + qt(1 - (0.05 / 2), n_choice - 1) * se)
+data_summary
+```
+
+## All Modals
+
+```{r}
+violin_all <- 
+  make_violin(data_normalized, Choice, all_norm, "Speaker Choice", "freq of All Modal Verbs in final round")
+violin_all
+
+ci_all <- 
+  make_ci(data_normalized, Choice, all_norm, "Speaker Choice", "freq of All Modal Verbs in final round")
+ci_all
+
+wilcox.test(
+  all_norm ~ Choice,
+  data = data_normalized,
+  exact = FALSE
+)
+
+violin_comp <-
+  make_violin_combined(data_strength, Choice, norm, Strength, "Speaker Choice", "freq of Weak Modal Verbs in final round", facet_order = c("weak", "strong"))
+violin_comp
+
+ci_comp <-
+  make_ci_combined(data_strength, Choice, norm, Strength, "Speaker Choice", "freq of Weak Modal Verbs in final round", facet_order = c("weak", "strong"))
+ci_comp
+
+data_stealers <- data_strength %>%
+  filter(Choice == "steal")
+
+wilcox.test(
+  norm ~ Strength, 
+  data = data_stealers,
+  exact = FALSE
+)
+
+data_summary = data_normalized %>%
+  group_by(Choice) %>%
+  summarize(mean = mean(all_norm), sd = sd(all_norm), n_choice = n()) %>%
+    mutate(se = sd/sqrt(n_choice),
+         ci_lower = mean - qt(1 - (0.05 / 2), n_choice - 1) * se,
+         ci_upper = mean + qt(1 - (0.05 / 2), n_choice - 1) * se)
+data_summary
+```
+
+
+## Opponent Choice
+
+```{r}
+violin_opp <-
+  make_violin_combined(data_strength, OpponentChoice, norm, Strength, y_title = "Modal verb usage (speaker)",
+  x_title = "Opponent choice", facet_order = c("weak", "strong"))
+violin_opp
+
+
+ci_opp <- 
+  make_ci_combined(data_strength, OpponentChoice, norm, Strength, "Opponent Choice", "Modal verb usage(speaker)", facet_order = c("weak", "strong"))
+ci_opp
+
+wilcox.test(
+  strong_norm ~ Choice,
+  data = data_normalized,
+  exact = FALSE
+)
+
+data_summary_weak = data_normalized %>%
+  group_by(OpponentChoice) %>%
+  summarize(mean = mean(weak_norm), sd = sd(weak_norm), n_choice = n()) %>%
+    mutate(se = sd/sqrt(n_choice),
+         ci_lower = mean - qt(1 - (0.05 / 2), n_choice - 1) * se,
+         ci_upper = mean + qt(1 - (0.05 / 2), n_choice - 1) * se)
+data_summary_weak
+
+data_summary_strong = data_normalized %>%
+  group_by(OpponentChoice) %>%
+  summarize(mean = mean(strong_norm), sd = sd(strong_norm), n_choice = n()) %>%
+    mutate(se = sd/sqrt(n_choice),
+         ci_lower = mean - qt(1 - (0.05 / 2), n_choice - 1) * se,
+         ci_upper = mean + qt(1 - (0.05 / 2), n_choice - 1) * se)
+data_summary_strong
+```
+
+
+
+
+# Plots for Poster
+
+```{r}
+palette_2 <- c("goldenrod1", "mediumorchid1")
+
+make_violin_trans <- function(data, x, y, x_title, y_title) {
+  medians <- data %>%
+    group_by({{ x }}) %>%
+    summarize(median_val = median({{ y }}))
+  
+  ggplot(data, aes(x = {{ x }}, y = {{ y }}, fill = {{ x }})) +
+  geom_boxplot(size = 1, width = 0.8) + 
+  geom_violin(alpha = 0.4, scale = "width", width = 0.8, linewidth = 0.8) +
+  geom_text(
+      data = medians,
+      aes(x = {{ x }}, y = median_val, label = round(median_val, 2)),
+      color = "black",
+      vjust = -0.5,
+      size = 6
+    ) +
+    xlab(paste("\n", x_title, "\n")) +
+    ylab(paste("\n", y_title, "\n")) +
+    labs(fill = x_title) +
+    theme_minimal() +
+    theme(
+      panel.background = element_rect(fill = "transparent", color = NA),
+      plot.background  = element_rect(fill = "transparent", color = NA),
+      legend.background = element_rect(fill = "transparent", color = NA),
+      legend.key = element_rect(fill = "transparent", color = NA),
+      
+      legend.text  = element_text(size = 14),
+      legend.title = element_text(size = 16),
+      legend.position = c(0.5, 0.8),
+      #legend.position = "none",
+      title = element_text(size = 12, face = "bold"),
+      plot.title = element_text(hjust = 0),
+      axis.title = element_text(size = 18),
+      axis.text = element_text(size = 20, face = "bold"),
+      strip.text.x = element_text(size = 12)
+    ) +
+    scale_fill_manual(values = palette_2)
+}
+
+make_ci_trans <- function(data, x, y, x_title, y_title) {
+  data_summary = data %>%
+  group_by({{ x }}) %>%
+  summarize(mean = mean({{ y }}), sd = sd({{ y }}), n_choice = n()) %>%
+    mutate(se = sd/sqrt(n_choice),
+         ci_lower = mean - qt(1 - (0.05 / 2), n_choice - 1) * se,
+         ci_upper = mean + qt(1 - (0.05 / 2), n_choice - 1) * se)
+
+ci <- ggplot(data_summary, aes(x = {{ x }}, y = mean, color = {{ x }})) +
+  geom_point() +
+  geom_errorbar(aes(ymin = ci_lower, ymax = ci_upper), linewidth = 6) + 
+  xlab(paste("\n", x_title, "\n")) +
+  ylab(paste("\n", y_title, "\n")) +
+  labs(color = x_title) +
+  theme_minimal() +
+    theme(
+      panel.background = element_rect(fill = "transparent", color = NA),
+      plot.background  = element_rect(fill = "transparent", color = NA),
+      legend.background = element_rect(fill = "transparent", color = NA),
+      legend.key = element_rect(fill = "transparent", color = NA),
+      
+      legend.position = "none",
+      axis.title.x = element_blank(),
+      axis.title.y = element_blank(),
+      
+      title = element_text(size = 16, face = "bold", color = "white"),
+      plot.title = element_text(hjust = 0, color = "white"),
+      axis.title = element_text(size = 24, color = "white"),
+      axis.text = element_text(size = 40, face = "bold", color = "white"),
+      strip.text.x = element_text(size = 18, color = "white")
+    ) +
+  scale_color_manual(values = palette_2)
+} 
+
+
+p <- 
+  make_violin_trans(data_normalized, Choice, weak_norm, "Speaker Choice", "freq of Weak Modal Verbs in final round")
+ggsave("violin_wk.svg", p, bg = "transparent")
+
+v_strong <- 
+  make_violin_trans(data_normalized, Choice, strong_norm, "Speaker Choice", "freq of Strong Modal Verbs in final round")
+ggsave("violin_st.svg", v_strong, bg = "transparent")
+
+ci_wk <- 
+  make_ci_trans(data_normalized, Choice, weak_norm, "Speaker Choice", "freq of Weak Modal Verbs")
+
+ggsave("ci_wk.svg", ci_wk, bg = "transparent")
+
+ci_st <- 
+  make_ci_trans(data_normalized, Choice, strong_norm, "Speaker Choice", "freq of Weak Modal Verbs")
+
+ggsave("ci_st.svg", ci_st, bg = "transparent")
+```
